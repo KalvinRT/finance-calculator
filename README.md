@@ -29,27 +29,27 @@ Finance Calculator
 2. Loan Payment
 3. Exit
 Choose option 1, 2 or 3: 1
-Enter principal amount: 5000
-Enter annual interest rate (%): 7
-Enter number of years: 5
-Final investment value: $7012.76
+- Enter principal amount: 5000
+- Enter annual interest rate (%): 7
+- Enter number of years: 5
+- Final investment value: $7012.76
 
 Finance Calculator
 1. Investment Growth
 2. Loan Payment
 3. Exit
 Choose option 1, 2 or 3: 2
-Enter loan amount: 10000
-Enter annual interest rate (%): 6
-Enter number of years: 3
-Monthly Payment: $304.22/month
+- Enter loan amount: 10000
+- Enter annual interest rate (%): 6
+- Enter number of years: 3
+- Monthly Payment: $304.22/month
 
 Finance Calculator
 1. Investment Growth
 2. Loan Payment
 3. Exit
 Choose option 1, 2 or 3: 3
-Goodbye.
+- Goodbye.
 
 ## Purpose
 
